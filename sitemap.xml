@@ -6,7 +6,7 @@
   </url>
   <url>
     <loc>https://your-website-url.example.com/posts/how-are-the-chicago-bears-winning-nfl-games-in-two-minutes-time/index.html</loc>
-    <lastmod>2026-04-10T20:09:17.130Z</lastmod>
+    <lastmod>2026-04-24T19:54:33.739Z</lastmod>
   </url>
   <url>
     <loc>https://your-website-url.example.com/posts/post-with-code/index.html</loc>
@@ -19,5 +19,9 @@
   <url>
     <loc>https://your-website-url.example.com/index.html</loc>
     <lastmod>2026-03-30T18:49:42.788Z</lastmod>
+  </url>
+  <url>
+    <loc>https://your-website-url.example.com/posts/the-chicago-white-sox-still-suck/index.html</loc>
+    <lastmod>2026-04-24T20:30:39.792Z</lastmod>
   </url>
 </urlset>
